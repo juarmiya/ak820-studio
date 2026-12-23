@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs & packaged installers
+dist/
+dist-electron/
+release/
+
+# Personal / copyrighted GIFs kept locally
+gifs/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+.env
+.env.local
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
