@@ -43,18 +43,12 @@ La aplicación original del Ajazz AK820 Pro obliga a conectar el teclado por cab
 
 ## Capturas de pantalla
 
-<!-- Guarda tus capturas en docs/screenshots/ y descomenta las líneas de abajo -->
-<!--
-| Panel principal | RGB Studio |
-| :---: | :---: |
-| ![Panel](docs/screenshots/dashboard.png) | ![RGB Studio](docs/screenshots/rgb-studio.png) |
+### Panel principal
+![Panel principal](docs/screenshots/dashboard.png)
 
-| Personalización de teclas | Pantalla TFT |
+| Efectos de iluminación | RGB Studio |
 | :---: | :---: |
-| ![Personalizar](docs/screenshots/customize.png) | ![Pantalla TFT](docs/screenshots/tft-screen.png) |
--->
-
-*Capturas próximamente — guarda las imágenes en `docs/screenshots/` para mostrarlas aquí.*
+| ![Iluminación](docs/screenshots/lighting.png) | ![RGB Studio](docs/screenshots/rgb-studio.png) |
 
 ## Descargar e instalar (Windows)
 

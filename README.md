@@ -43,18 +43,12 @@ The official software for the Ajazz AK820 Pro requires plugging the keyboard in 
 
 ## Screenshots
 
-<!-- Add your screenshots in docs/screenshots/ and uncomment the lines below -->
-<!--
-| Dashboard | RGB Studio |
-| :---: | :---: |
-| ![Dashboard](docs/screenshots/dashboard.png) | ![RGB Studio](docs/screenshots/rgb-studio.png) |
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
 
-| Key Customization | TFT Screen |
+| Lighting Effects | RGB Studio |
 | :---: | :---: |
-| ![Customize](docs/screenshots/customize.png) | ![TFT Screen](docs/screenshots/tft-screen.png) |
--->
-
-*Screenshots coming soon — run the app and drop captures into `docs/screenshots/`.*
+| ![Lighting](docs/screenshots/lighting.png) | ![RGB Studio](docs/screenshots/rgb-studio.png) |
 
 ## Download & Install (Windows)
 
